@@ -1,4 +1,4 @@
-**### Wiki de IMCalculator**
+
 Acerca de
 IMCalculator es una aplicación web que permite a los usuarios calcular su Índice de Masa Corporal (IMC). Los usuarios pueden registrarse, iniciar sesión, calcular su IMC y ver un historial de sus cálculos de IMC.
 
