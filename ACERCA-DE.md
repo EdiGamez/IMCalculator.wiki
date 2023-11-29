@@ -59,3 +59,4 @@ registro.html: Esta vista permite a los usuarios registrarse en la aplicación. 
 login.html: Esta vista permite a los usuarios iniciar sesión en la aplicación. Contiene un formulario de inicio de sesión con campos para el nombre de usuario y la contraseña.
 
 imc.html: Esta vista permite a los usuarios calcular su IMC y ver un historial de sus cálculos de IMC. Contiene un formulario para calcular el IMC y una tabla para mostrar el historial de IMC.
+[GO TO DIAGRAMAS](https://github.com/EdiGamez/IMCalculator/wiki/diagramas)     [GO TO GUIA](https://github.com/EdiGamez/IMCalculator/wiki/guia)
