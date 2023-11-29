@@ -13,7 +13,8 @@ Aquí puedes encontrar el diagrama de la base de datos:
 ![image](https://github.com/EdiGamez/IMCalculator/assets/97655173/49f81968-e69a-4bd7-bdd0-ac5b842b68ba)
 
 **## Diseño de Interfaces**
-![image](https://github.com/EdiGamez/IMCalculator/assets/97655173/0b540167-59ba-4b01-b1a6-986356e24c75)
-![image](https://github.com/EdiGamez/IMCalculator/assets/97655173/24c6416c-82ea-40e1-be2d-0418ad629e2d)
-![image](https://github.com/EdiGamez/IMCalculator/assets/97655173/0d5f24de-1e52-4ef3-a9d7-0da9dd014f7c)
+![image](https://github.com/EdiGamez/IMCalculator/assets/97655173/4be706f9-2a81-493e-b9e1-4472de0e4599)
+![image](https://github.com/EdiGamez/IMCalculator/assets/97655173/2e40da96-c65f-4697-8a79-d7e54ad61b83)
+![image](https://github.com/EdiGamez/IMCalculator/assets/97655173/1a35402a-9907-4bdd-bec2-9c98f3829cd3)
+
 
