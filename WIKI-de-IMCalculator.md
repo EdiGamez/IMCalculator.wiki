@@ -3,41 +3,59 @@ Acerca de
 IMCalculator es una aplicación web que permite a los usuarios calcular su Índice de Masa Corporal (IMC). Los usuarios pueden registrarse, iniciar sesión, calcular su IMC y ver un historial de sus cálculos de IMC.
 
 **### Proyecto**
-El proyecto consta de 10 clases principales:
+El proyecto consta de 10 clases principales y 3 vistas:
 
 Modelo: Usuario, IMC
 Repositorio: UsuarioRepository, IMCRepository
 Servicio: UsuarioService, IMCService
 Controlador: UsuarioController, IMCController
 Excepción: UsuarioNullException, UsuarioAlreadyExistsException
+Vistas: login.html, registro.html, imc.html
 
 **## Modelo**
-Las clases Usuario e IMC forman parte del modelo. Estas clases representan las entidades que se almacenan en la base de datos.
+Este paquete contiene las clases Usuario e IMC, que representan las entidades que se almacenan en la base de datos.
+
+Usuario: Esta clase representa a un usuario en la aplicación. Contiene campos para el nombre de usuario, la contraseña, la edad, la estatura, el nombre, el apellido y el sexo. También incluye métodos getter y setter para cada campo.
+
+IMC: Esta clase representa un cálculo del Índice de Masa Corporal (IMC) de un usuario. Contiene campos para el usuario, la masa corporal, el valor del IMC y la fecha del cálculo. También incluye métodos getter y setter para cada campo.
 
 **## Repositorio**
-Las interfaces UsuarioRepository e IMCRepository proporcionan métodos para interactuar con la base de datos.
+
+Este paquete contiene las interfaces UsuarioRepository e IMCRepository, que proporcionan métodos para interactuar con la base de datos
+
+UsuarioRepository: Esta interfaz extiende JpaRepository y proporciona métodos para buscar usuarios por nombre de usuario y verificar la existencia de un usuario por nombre de usuario.
+
+IMCRepository: Esta interfaz extiende JpaRepository y proporciona métodos para verificar la existencia de un registro de IMC por ID y para buscar registros de IMC por usuario, ordenados por fecha en orden descendente.
 
 **## Servicio**
-Las clases UsuarioService e IMCService encapsulan la lógica de negocio de la aplicación.
+
+Este paquete contiene las clases UsuarioService e IMCService, que encapsulan la lógica de negocio de la aplicación.
+
+UsuarioService: Esta clase encapsula la lógica de negocio relacionada con los usuarios. Proporciona métodos para registrar usuarios, iniciar sesión, verificar la existencia de un nombre de usuario y obtener el usuario actual de la sesión.
+
+IMCService: Esta clase encapsula la lógica de negocio relacionada con el cálculo del IMC. Proporciona métodos para guardar un cálculo de IMC y obtener el historial de cálculos de IMC de un usuario.
 
 **## Controlador**
-Las clases UsuarioController e IMCController manejan las solicitudes HTTP de los usuarios y actualizan el modelo y la vista en consecuencia.
+
+Este paquete contiene las clases UsuarioController e IMCController, que manejan las solicitudes HTTP de los usuarios y actualizan el modelo y la vista en consecuencia.
+
+UsuarioController: Este controlador maneja las solicitudes HTTP relacionadas con los usuarios. Proporciona métodos para manejar las solicitudes de inicio de sesión, registro y cierre de sesión.
+
+IMCController: Este controlador maneja las solicitudes HTTP relacionadas con el cálculo del IMC. Proporciona métodos para manejar las solicitudes de cálculo del IMC.
 
 **## Excepción**
-Las clases UsuarioNullException y UsuarioAlreadyExistsException se lanzan cuando ocurren ciertos errores en la aplicación.
 
-**## ### Diseño de la base de datos**
-La base de datos de la aplicación consta de dos tablas: usuario e imc. La tabla usuario almacena la información de los usuarios y la tabla imc almacena los cálculos de IMC de los usuarios. Hay una relación de muchos a uno entre la tabla imc y la tabla usuario, lo que significa que un usuario puede tener muchos cálculos de IMC.
+Este paquete contiene las clases UsuarioNullException y UsuarioAlreadyExistsException, que son excepciones personalizadas que se lanzan cuando ocurren ciertos errores en la aplicación.
 
-**## Diagrama de clases**
-Aquí puedes encontrar el diagrama de clases de la aplicación:
+UsuarioNullException: Esta es una excepción personalizada que se lanza cuando el usuario es null.
 
-![Diagrama de clases]
+UsuarioAlreadyExistsException: Esta es una excepción personalizada que se lanza cuando el nombre de usuario ya existe.
 
-**## Diagrama de la base de datos**
-Aquí puedes encontrar el diagrama de la base de datos:
+**## Vistas**
+Las vistas de la aplicación están compuestas por tres archivos HTML principales que definen la interfaz de usuario de la aplicación
 
-*## ![Diagrama de la base de datos]******
+registro.html: Esta vista permite a los usuarios registrarse en la aplicación. Contiene un formulario de registro con campos para el nombre, apellido, edad, estatura, sexo, nombre de usuario y contraseña.
 
-**## Guías**
-En esta sección, encontrarás guías paso a paso sobre cómo realizar tareas comunes en la aplicación, como registrarte, iniciar sesión, calcular tu IMC y ver tu historial de IMC.
+login.html: Esta vista permite a los usuarios iniciar sesión en la aplicación. Contiene un formulario de inicio de sesión con campos para el nombre de usuario y la contraseña.
+
+imc.html: Esta vista permite a los usuarios calcular su IMC y ver un historial de sus cálculos de IMC. Contiene un formulario para calcular el IMC y una tabla para mostrar el historial de IMC.
