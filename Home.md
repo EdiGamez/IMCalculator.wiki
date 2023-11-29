@@ -2,8 +2,8 @@
 **### INDICE**
 
 
-*** [ACERCA DE](https://github.com/EdiGamez/IMCalculator/wiki/acerca-de)**
+[ACERCA DE](https://github.com/EdiGamez/IMCalculator/wiki/acerca-de)
 
-*** [DIAGRAMAS](https://github.com/EdiGamez/IMCalculator/wiki/diagramas)**
+[DIAGRAMAS](https://github.com/EdiGamez/IMCalculator/wiki/diagramas)
 
-*** [GUIA](https://github.com/EdiGamez/IMCalculator/wiki/guia)**
+[GUIA](https://github.com/EdiGamez/IMCalculator/wiki/guia)
