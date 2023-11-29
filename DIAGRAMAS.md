@@ -18,3 +18,4 @@ Aquí puedes encontrar el diagrama de la base de datos:
 ![image](https://github.com/EdiGamez/IMCalculator/assets/97655173/1a35402a-9907-4bdd-bec2-9c98f3829cd3)
 
 
+[GO TO ACERCA DE](https://github.com/EdiGamez/IMCalculator/wiki/ACERCA-DE) [GO TO GUIA](https://github.com/EdiGamez/IMCalculator/wiki/guia)
