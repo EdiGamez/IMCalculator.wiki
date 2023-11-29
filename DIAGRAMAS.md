@@ -5,7 +5,7 @@ La base de datos de la aplicación consta de dos tablas: usuario e imc. La tabla
 **## Diagrama de clases**
 Aquí puedes encontrar el diagrama de clases de la aplicación:
 
-![image](https://github.com/EdiGamez/IMCalculator/assets/97655173/19c4f410-0594-42e7-8499-69bbc523d8f9)
+![image](https://github.com/EdiGamez/IMCalculator/assets/97655173/b67db1cc-c3ee-4b5c-907e-fe077f953e93)
 
 **## Diagrama de la base de datos**
 Aquí puedes encontrar el diagrama de la base de datos:
