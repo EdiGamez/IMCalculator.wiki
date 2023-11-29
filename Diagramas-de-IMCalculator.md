@@ -13,6 +13,7 @@ Aquí puedes encontrar el diagrama de la base de datos:
 ![image](https://github.com/EdiGamez/IMCalculator/assets/97655173/49f81968-e69a-4bd7-bdd0-ac5b842b68ba)
 
 **## Diseño de Interfaces**
+![image](https://github.com/EdiGamez/IMCalculator/assets/97655173/0b540167-59ba-4b01-b1a6-986356e24c75)
+![image](https://github.com/EdiGamez/IMCalculator/assets/97655173/24c6416c-82ea-40e1-be2d-0418ad629e2d)
+![image](https://github.com/EdiGamez/IMCalculator/assets/97655173/0d5f24de-1e52-4ef3-a9d7-0da9dd014f7c)
 
-**## Guías**
-En esta sección, encontrarás guías paso a paso sobre cómo realizar tareas comunes en la aplicación, como registrarte, iniciar sesión, calcular tu IMC y ver tu historial de IMC.
