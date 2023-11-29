@@ -4,3 +4,5 @@ Al acceder a la pagina te direcciona al login donde tienes la opción de registr
 Una vez accedar, te saldrá un formulario que trae tu estatura que colocaste al momento de registrarte y un input text para tu peso. Cuando los dos sean correctos seleccionas el boton de "Calcualr" y se actualiza la página con tu resultado mostrado en la tabla junto a tus anteriores calculos.
 
 Igualmente tienes el botón de cerrar sesión, el cual te redirecciona al login y te prohibe el acceso a la calculadora hasta que inicies sesión nuevamente.
+
+[GO TO ACERCA DE](https://github.com/EdiGamez/IMCalculator/wiki/ACERCA-DE) [GO TO DIAGRAMAS](https://github.com/EdiGamez/IMCalculator/wiki/diagramas)
